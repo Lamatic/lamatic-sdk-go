@@ -1,14 +1,15 @@
 # Lamatic Ai Go SDK
 
 > [!IMPORTANT]
-> This is an **unofficial** Go SDK for the [Lamatic AI](https://lamatic.ai/) platform.
+> **Deprecated.** The [Go SDK](https://github.com/Lamatic/lamatic-sdk/tree/main/go) moved to the shared Lamatic SDK repository.
+> Replace `github.com/Lamatic/lamatic-sdk-go/pkg/lamatic` with `github.com/Lamatic/lamatic-sdk/go/pkg/lamatic` in your imports, then run `go mod tidy`.
 
 The Lamatic Go SDK provides a simple way to interact with the Lamatic AI platform from your Go applications.
 
 ## Installation
 
 ```bash
-go get github.com/Lamatic/lamatic-sdk-go
+go get github.com/Lamatic/lamatic-sdk/go/pkg/lamatic@latest
 ```
 
 ## Getting Started
@@ -19,7 +20,7 @@ package main
 import (
 	"context"
 	"fmt"
-	"github.com/Lamatic/lamatic-sdk-go/pkg/lamatic"
+	"github.com/Lamatic/lamatic-sdk/go/pkg/lamatic"
 )
 
 func main() {
