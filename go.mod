@@ -1,3 +1,4 @@
+// Deprecated: Use github.com/Lamatic/lamatic-sdk/go instead.
 module github.com/Lamatic/lamatic-sdk-go
 
 go 1.25.4
